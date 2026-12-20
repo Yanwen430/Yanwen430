@@ -15,7 +15,7 @@ I turn messy real-world marketing operations into systems. At Knauf I lead globa
 
 - Data import design that cut manual imports by local markets by 50% within a year, while marketable contacts grew 55%
 - Standardised lead qualification and scoring models adopted across markets
-- Plug-and-play nurturing kits rolled out to 12 markets
+- Supported adoption of the team's plug-and-play nurturing kits across 12 markets
 
 ## Certifications
 
